@@ -14,6 +14,8 @@ Dari direktori yang berisi `index.html`, jalankan `python -m http.server 8000`, 
 
 ## Aset
 
-Lisensi DM Sans dan Instrument Serif tersedia di `assets/fonts/`. Ilustrasi stasiun cuaca dan lanskap digunakan sebagai visual tematik portofolio.
+Lisensi DM Sans dan Instrument Serif tersedia di `assets/fonts/`. Ilustrasi stasiun cuaca, model INTIP, dan lanskap dibuat untuk portofolio ini. Sampul METEOPATH memakai logo serta ilustrasi atmosfer dari proyek aslinya.
+
+Peta pada sampul Rain Tracker menggunakan koordinat titik pantau dari proyek, data [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) dan peta dasar [OpenFreeMap](https://openfreemap.org/).
 
 [Profil LinkedIn](https://www.linkedin.com/in/muhammad-panji-islami-6a766b370/)
