@@ -8,9 +8,15 @@ Portofolio mahasiswa Meteorologi Institut Teknologi Bandung. Situs ini memuat pr
 | Rain Tracker Meteo | [Dasbor cuaca Jawa Barat](https://zeezieprog.github.io/OpenMeteo/) |
 | METEOPATH | [Atlas spesialisasi dan karier meteorologi](https://zeezieprog.github.io/Meteopath/) |
 
+[Buka portofolio di GitHub Pages](https://zeezieprog.github.io/Portofolio-Panji-/)
+
 ## Menjalankan situs
 
 Dari direktori yang berisi `index.html`, jalankan `python -m http.server 8000`, lalu buka `http://localhost:8000/`. Seluruh aset antarmuka disimpan bersama situs.
+
+## Memperbarui GitHub Pages
+
+Sumber utama berada di branch `main`. Publikasi memakai direktori akar branch `gh-pages`. Setelah menguji revisi di `main`, majukan `gh-pages` ke commit yang sama untuk menerbitkannya.
 
 ## Aset
 
